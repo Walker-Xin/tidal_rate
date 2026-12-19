@@ -1,0 +1,86 @@
+{
+ "R_cap_ratio": {
+  "value": 4.802766277630724,
+  "error": 4.265713362655109e-15,
+  "error_basis": "rounding (closed form)",
+  "definition": "R_cap^max/R_cap^min = (L_cap(-1)/L_cap(+1))^2 at a = 0.99"
+ },
+ "c1": {
+  "value": -0.07970188145948157,
+  "error": 1.3877787807814457e-16,
+  "error_basis": "|Q(n) - Q(2n)|, n = 32 Gauss nodes",
+  "definition": "Legendre c_1 of L_tde^2/<L_tde^2>_x at a = 0.99, M = 1e+07 M_sun"
+ },
+ "c2": {
+  "value": 0.004111007861265946,
+  "error": 1.0460382560140147e-14,
+  "error_basis": "|Q(n) - Q(2n)|, n = 32 Gauss nodes",
+  "definition": "Legendre c_2 of L_tde^2/<L_tde^2>_x at a = 0.99, M = 1e+07 M_sun"
+ },
+ "x_cross_M8e7": {
+  "value": -0.43594583941988685,
+  "error": 5.487111310274714e-14,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "x where L_tde meets L_cap at a = 0.99, M = 8e+07 M_sun"
+ },
+ "M_hills_a0": {
+  "value": 90390476.94842668,
+  "error": 4.519523847421334e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "Hills mass max_x M_cross(x) at a = 0.0 [M_sun]"
+ },
+ "M_hills_a075": {
+  "value": 214258908.32219657,
+  "error": 1.071294541610983e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "Hills mass max_x M_cross(x) at a = 0.75 [M_sun]"
+ },
+ "M_onset_a075": {
+  "value": 57694548.303841814,
+  "error": 2.8847274151920907e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "crossing onset (x = -1) at a = 0.75 [M_sun]"
+ },
+ "M_polar_a075": {
+  "value": 107222483.88284287,
+  "error": 5.361124194142144e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "x_cross = 0 at a = 0.75 [M_sun]"
+ },
+ "M_prograde_a075": {
+  "value": 214258908.32219657,
+  "error": 1.071294541610983e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "prograde crossing (x = +1); equals M_hills (no island) at a = 0.75 [M_sun]"
+ },
+ "M_hills_a099": {
+  "value": 588485169.6632029,
+  "error": 2.9424258483160143e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "Hills mass max_x M_cross(x) at a = 0.99 [M_sun]"
+ },
+ "M_onset_a099": {
+  "value": 51617555.16469629,
+  "error": 2.5808777582348146e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "crossing onset (x = -1) at a = 0.99 [M_sun]"
+ },
+ "M_polar_a099": {
+  "value": 127599473.93737283,
+  "error": 6.379973696868642e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "x_cross = 0 at a = 0.99 [M_sun]"
+ },
+ "M_prograde_a099": {
+  "value": 543293625.535255,
+  "error": 2.716468127676275e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "prograde crossing (x = +1); double-crossing island up to M_hills at a = 0.99 [M_sun]"
+ },
+ "x_hills_a099": {
+  "value": 0.8751636489033054,
+  "error": 8.878041712303483e-08,
+  "error_basis": "S perturbed by 1e-13 (second order at the maximum) + xatol",
+  "definition": "inclination of the off-equatorial Hills mass at a = 0.99"
+ }
+}

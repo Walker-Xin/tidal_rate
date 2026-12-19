@@ -1,0 +1,46 @@
+{
+ "full_cone_ratio": {
+  "value": 1.9304267209419128,
+  "error": 0.0,
+  "definition": "int_{-1}^0 L_cap^2 dx / int_0^1 L_cap^2 dx"
+ },
+ "ratio_q1_sink_L1": {
+  "value": 1.7775278941326826,
+  "error": 8.370830032200516e-05,
+  "definition": "F-/F+ at q = 1, sink, Lambda = 1"
+ },
+ "sink_vs_periodic_ratio_q1_L1": {
+  "value": -0.011604394038607468,
+  "error": 0.0005801270200787768,
+  "definition": "(F-/F+)_sink / (F-/F+)_periodic - 1 at q = 1, Lambda = 1"
+ },
+ "ratio_q1_sink_L0": {
+  "value": 1.1237180040937589,
+  "error": 0.0,
+  "definition": "F-/F+ at q = 1, sink, Lambda = 0"
+ },
+ "sink_vs_periodic_ratio_q1_L0": {
+  "value": 0.014990310031880671,
+  "error": 0.0002622920933758962,
+  "definition": "(F-/F+)_sink / (F-/F+)_periodic - 1 at q = 1, Lambda = 0"
+ },
+ "ratio_q1_sink_Linf": {
+  "value": 2.430396607642785,
+  "error": 0.0,
+  "definition": "F-/F+ at q = 1, sink, Lambda = inf"
+ },
+ "sink_vs_periodic_ratio_q1_Linf": {
+  "value": 0.049949448692567344,
+  "error": 0.00022532621318807023,
+  "definition": "(F-/F+)_sink / (F-/F+)_periodic - 1 at q = 1, Lambda = inf"
+ },
+ "max_abs_delta_F": {
+  "value": 0.038614290932773354,
+  "error": 7.162080139105585e-06,
+  "at": {
+   "q": 0.0001,
+   "lambda": "inf"
+  },
+  "definition": "max over the sweep of |F(Lambda)/F(Lambda=1) - 1|"
+ }
+}

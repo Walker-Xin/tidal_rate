@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the Letter."
+title: tidal_rate
+type: software
+authors:
+  - family-names: Xin
+    given-names: Wenkang
+    affiliation: University of Oxford
+version: 1.0.0
+license: GPL-3.0-only
+repository-code: "https://github.com/Walker-Xin/tidal_rate"
+preferred-citation:
+  type: article
+  title: Inclination Diffusion in Relativistic Loss Cones
+  authors:
+    - family-names: Xin
+      given-names: Wenkang
+      affiliation: University of Oxford

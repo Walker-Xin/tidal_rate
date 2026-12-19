@@ -1,0 +1,19 @@
+# Fig. 2: Kerr capture at a = 0.99, R0 = 1e-5. Loss region R < R_cap(x) = R0 L_cap^2 / <L_cap^2>_x.
+spin = 0.99
+r0 = 1e-5
+lambdas = [0.0, 1.0, inf]
+
+[profiles]
+q = 1.0
+
+[sweep]
+# 50 log-spaced q in [1e-4, 1e4] (the letter's display grid, shared with Fig. 3)
+log10_q_min = -4.0
+log10_q_max = 4.0
+n_q = 50
+
+[periodic_sweep]
+# pericentre markers on the same 50-point grid (as for Fig. 3)
+log10_q_min = -4.0
+log10_q_max = 4.0
+n_q = 50

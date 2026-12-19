@@ -1,0 +1,7093 @@
+{
+ "campaign": "dipole_response",
+ "created_utc": "2026-12-17T06:47:52+00:00",
+ "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+ "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830",
+ "config": "configs/dipole.toml",
+ "inputs": {
+  "inputs/Cloc_kerr.wl": "84aaaa46089158a63bc4cb5b29342883c2bfd1700abb7ef1ebddd5374eeba4b6"
+ },
+ "grid_rules_sha256": "4c7b1c14a4ed2f94bd55b6357413a2a7b5b1cd3bc9ca69364f8c1e1fa962626b",
+ "git": {
+  "commit": "c5c983f3345c0fa7f7021bc3654f3535a71de732",
+  "branch": "publication-suite",
+  "dirty": false
+ },
+ "versions": {
+  "python": "3.13.5",
+  "numpy": "2.3.1",
+  "scipy": "1.16.0",
+  "matplotlib": "3.10.3",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "records": [
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_analytic",
+   "case": "analytic_L0",
+   "seconds": 0.0038920841179788113,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 93.15625,
+   "extra": {
+    "n": 481
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_analytic",
+   "case": "analytic_L1",
+   "seconds": 0.04637574986554682,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 93.3125,
+   "extra": {
+    "n": 481
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0001_L0",
+   "seconds": 0.9860259161796421,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 99.578125,
+   "extra": {
+    "q": 0.0001,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0001_L0_half",
+   "seconds": 0.509706084150821,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 101.140625,
+   "extra": {
+    "q": 0.0001,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0001_L0_time",
+   "seconds": 0.48537016613408923,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 103.609375,
+   "extra": {
+    "q": 0.0001,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000145635_L0",
+   "seconds": 0.9472834579646587,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 107.65625,
+   "extra": {
+    "q": 0.00014563484775012445,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000145635_L0_half",
+   "seconds": 0.5057352501899004,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 108.109375,
+   "extra": {
+    "q": 0.00014563484775012445,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000145635_L0_time",
+   "seconds": 0.5074443330522627,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 109.921875,
+   "extra": {
+    "q": 0.00014563484775012445,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000212095_L0",
+   "seconds": 0.956750167068094,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 111.640625,
+   "extra": {
+    "q": 0.00021209508879201905,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000212095_L0_half",
+   "seconds": 0.5076394171919674,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 113.1875,
+   "extra": {
+    "q": 0.00021209508879201905,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000212095_L0_time",
+   "seconds": 0.5095942080952227,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 116.453125,
+   "extra": {
+    "q": 0.00021209508879201905,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000308884_L0",
+   "seconds": 0.9465607081074268,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 117.3125,
+   "extra": {
+    "q": 0.00030888435964774815,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000308884_L0_half",
+   "seconds": 0.5168096658308059,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 117.734375,
+   "extra": {
+    "q": 0.00030888435964774815,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000308884_L0_time",
+   "seconds": 0.5003818338736892,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 119.140625,
+   "extra": {
+    "q": 0.00030888435964774815,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000449843_L0",
+   "seconds": 0.9887900419998914,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 120.09375,
+   "extra": {
+    "q": 0.0004498432668969444,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000449843_L0_half",
+   "seconds": 0.5175468330271542,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 120.53125,
+   "extra": {
+    "q": 0.0004498432668969444,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000449843_L0_time",
+   "seconds": 0.4790910838637501,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 122.15625,
+   "extra": {
+    "q": 0.0004498432668969444,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000655129_L0",
+   "seconds": 0.9964968750718981,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 122.34375,
+   "extra": {
+    "q": 0.0006551285568595509,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000655129_L0_half",
+   "seconds": 0.5135978751350194,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 122.796875,
+   "extra": {
+    "q": 0.0006551285568595509,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000655129_L0_time",
+   "seconds": 0.5027735410258174,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 122.84375,
+   "extra": {
+    "q": 0.0006551285568595509,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000954095_L0",
+   "seconds": 0.972415833035484,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 123.203125,
+   "extra": {
+    "q": 0.0009540954763499944,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000954095_L0_half",
+   "seconds": 0.5195351250004023,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 123.21875,
+   "extra": {
+    "q": 0.0009540954763499944,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000954095_L0_time",
+   "seconds": 0.5270539170596749,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 123.21875,
+   "extra": {
+    "q": 0.0009540954763499944,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0013895_L0",
+   "seconds": 0.8984023749362677,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 124.453125,
+   "extra": {
+    "q": 0.0013894954943731374,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0013895_L0_half",
+   "seconds": 0.5205383340362459,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 124.53125,
+   "extra": {
+    "q": 0.0013894954943731374,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0013895_L0_time",
+   "seconds": 0.47373333387076855,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 124.96875,
+   "extra": {
+    "q": 0.0013894954943731374,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00202359_L0",
+   "seconds": 0.957486666040495,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 126.46875,
+   "extra": {
+    "q": 0.0020235896477251557,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00202359_L0_half",
+   "seconds": 0.5100404999684542,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 126.515625,
+   "extra": {
+    "q": 0.0020235896477251557,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00202359_L0_time",
+   "seconds": 0.5066682500764728,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 126.96875,
+   "extra": {
+    "q": 0.0020235896477251557,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00294705_L0",
+   "seconds": 0.8740536670666188,
+   "unknowns": 1904,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 128.109375,
+   "extra": {
+    "q": 0.0029470517025518097,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00294705_L0_half",
+   "seconds": 0.5035915831103921,
+   "unknowns": 951,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 128.625,
+   "extra": {
+    "q": 0.0029470517025518097,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00294705_L0_time",
+   "seconds": 0.4438952920027077,
+   "unknowns": 1904,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 129.59375,
+   "extra": {
+    "q": 0.0029470517025518097,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00429193_L0",
+   "seconds": 0.846661166055128,
+   "unknowns": 1858,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 130.46875,
+   "extra": {
+    "q": 0.004291934260128779,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00429193_L0_half",
+   "seconds": 0.5001320000737906,
+   "unknowns": 929,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 130.828125,
+   "extra": {
+    "q": 0.004291934260128779,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00429193_L0_time",
+   "seconds": 0.4335114168934524,
+   "unknowns": 1858,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 131.328125,
+   "extra": {
+    "q": 0.004291934260128779,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00625055_L0",
+   "seconds": 0.8298298749141395,
+   "unknowns": 1812,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 131.921875,
+   "extra": {
+    "q": 0.0062505519252739694,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00625055_L0_half",
+   "seconds": 0.4884072500281036,
+   "unknowns": 905,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 132.59375,
+   "extra": {
+    "q": 0.0062505519252739694,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00625055_L0_time",
+   "seconds": 0.4236295409500599,
+   "unknowns": 1812,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 133.0,
+   "extra": {
+    "q": 0.0062505519252739694,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00910298_L0",
+   "seconds": 0.8120232499204576,
+   "unknowns": 1766,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 133.859375,
+   "extra": {
+    "q": 0.009102981779915217,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00910298_L0_half",
+   "seconds": 0.47419870807789266,
+   "unknowns": 883,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 134.015625,
+   "extra": {
+    "q": 0.009102981779915217,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00910298_L0_time",
+   "seconds": 0.4186040419153869,
+   "unknowns": 1766,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 134.140625,
+   "extra": {
+    "q": 0.009102981779915217,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.01_L0",
+   "seconds": 0.8041698329616338,
+   "unknowns": 1754,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 134.5,
+   "extra": {
+    "q": 0.01,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.01_L0_half",
+   "seconds": 0.47941141691990197,
+   "unknowns": 877,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 134.546875,
+   "extra": {
+    "q": 0.01,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.01_L0_time",
+   "seconds": 0.4113681248854846,
+   "unknowns": 1754,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 135.125,
+   "extra": {
+    "q": 0.01,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0132571_L0",
+   "seconds": 0.7921845000237226,
+   "unknowns": 1720,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 135.609375,
+   "extra": {
+    "q": 0.013257113655901081,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0132571_L0_half",
+   "seconds": 0.4711052500642836,
+   "unknowns": 859,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 135.9375,
+   "extra": {
+    "q": 0.013257113655901081,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0132571_L0_time",
+   "seconds": 0.40385333402082324,
+   "unknowns": 1720,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 136.265625,
+   "extra": {
+    "q": 0.013257113655901081,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.019307_L0",
+   "seconds": 0.7685683330055326,
+   "unknowns": 1674,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 136.359375,
+   "extra": {
+    "q": 0.019306977288832496,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.019307_L0_half",
+   "seconds": 0.4696980840526521,
+   "unknowns": 837,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 136.421875,
+   "extra": {
+    "q": 0.019306977288832496,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.019307_L0_time",
+   "seconds": 0.4010582088958472,
+   "unknowns": 1674,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 136.46875,
+   "extra": {
+    "q": 0.019306977288832496,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0281177_L0",
+   "seconds": 0.7561142921913415,
+   "unknowns": 1628,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 136.703125,
+   "extra": {
+    "q": 0.02811768697974228,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0281177_L0_half",
+   "seconds": 0.4509395419154316,
+   "unknowns": 813,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 137.078125,
+   "extra": {
+    "q": 0.02811768697974228,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0281177_L0_time",
+   "seconds": 0.3848516249563545,
+   "unknowns": 1628,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 137.09375,
+   "extra": {
+    "q": 0.02811768697974228,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0409492_L0",
+   "seconds": 0.7322258749045432,
+   "unknowns": 1582,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 137.265625,
+   "extra": {
+    "q": 0.040949150623804234,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0409492_L0_half",
+   "seconds": 0.44248674996197224,
+   "unknowns": 791,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 137.5625,
+   "extra": {
+    "q": 0.040949150623804234,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0409492_L0_time",
+   "seconds": 0.3729411249514669,
+   "unknowns": 1582,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 137.875,
+   "extra": {
+    "q": 0.040949150623804234,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0596362_L0",
+   "seconds": 0.7175942920148373,
+   "unknowns": 1536,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 138.4375,
+   "extra": {
+    "q": 0.05963623316594643,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0596362_L0_half",
+   "seconds": 0.44097370794042945,
+   "unknowns": 767,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 138.703125,
+   "extra": {
+    "q": 0.05963623316594643,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0596362_L0_time",
+   "seconds": 0.3670771250035614,
+   "unknowns": 1536,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 139.140625,
+   "extra": {
+    "q": 0.05963623316594643,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0868511_L0",
+   "seconds": 0.6974895829334855,
+   "unknowns": 1490,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 139.3125,
+   "extra": {
+    "q": 0.08685113737513521,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0868511_L0_half",
+   "seconds": 0.4216658330988139,
+   "unknowns": 745,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 139.453125,
+   "extra": {
+    "q": 0.08685113737513521,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0868511_L0_time",
+   "seconds": 0.35561054199934006,
+   "unknowns": 1490,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 139.5,
+   "extra": {
+    "q": 0.08685113737513521,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.12_L0",
+   "seconds": 0.6843381249345839,
+   "unknowns": 1450,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 140.046875,
+   "extra": {
+    "q": 0.12,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.12_L0_half",
+   "seconds": 0.4208288751542568,
+   "unknowns": 725,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 140.5625,
+   "extra": {
+    "q": 0.12,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.12_L0_time",
+   "seconds": 0.35065620904788375,
+   "unknowns": 1450,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 140.609375,
+   "extra": {
+    "q": 0.12,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.126486_L0",
+   "seconds": 0.6809252500534058,
+   "unknowns": 1443,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 140.828125,
+   "extra": {
+    "q": 0.12648552168552957,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.126486_L0_half",
+   "seconds": 0.4165108338929713,
+   "unknowns": 721,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.03125,
+   "extra": {
+    "q": 0.12648552168552957,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.126486_L0_time",
+   "seconds": 0.3435433330014348,
+   "unknowns": 1443,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 141.28125,
+   "extra": {
+    "q": 0.12648552168552957,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.14_L0",
+   "seconds": 0.6776716248132288,
+   "unknowns": 1431,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.328125,
+   "extra": {
+    "q": 0.14,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.14_L0_half",
+   "seconds": 0.4126859169919044,
+   "unknowns": 715,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.453125,
+   "extra": {
+    "q": 0.14,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.14_L0_time",
+   "seconds": 0.34587433305568993,
+   "unknowns": 1431,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 141.59375,
+   "extra": {
+    "q": 0.14,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.16_L0",
+   "seconds": 0.7046866249293089,
+   "unknowns": 1414,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.671875,
+   "extra": {
+    "q": 0.16,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.16_L0_half",
+   "seconds": 0.4108529160730541,
+   "unknowns": 707,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.671875,
+   "extra": {
+    "q": 0.16,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.16_L0_time",
+   "seconds": 0.353675999911502,
+   "unknowns": 1414,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 141.6875,
+   "extra": {
+    "q": 0.16,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.18_L0",
+   "seconds": 0.6660362919792533,
+   "unknowns": 1400,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.734375,
+   "extra": {
+    "q": 0.18,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.18_L0_half",
+   "seconds": 0.40878766612149775,
+   "unknowns": 699,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.734375,
+   "extra": {
+    "q": 0.18,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.18_L0_time",
+   "seconds": 0.3366242500487715,
+   "unknowns": 1400,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 141.75,
+   "extra": {
+    "q": 0.18,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.184207_L0",
+   "seconds": 0.6683237499091774,
+   "unknowns": 1397,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.828125,
+   "extra": {
+    "q": 0.18420699693267145,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.184207_L0_half",
+   "seconds": 0.40325891599059105,
+   "unknowns": 698,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.828125,
+   "extra": {
+    "q": 0.18420699693267145,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.184207_L0_time",
+   "seconds": 0.34329808386974037,
+   "unknowns": 1397,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 141.890625,
+   "extra": {
+    "q": 0.18420699693267145,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.2_L0",
+   "seconds": 0.6754350420087576,
+   "unknowns": 1387,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.9375,
+   "extra": {
+    "q": 0.2,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.2_L0_half",
+   "seconds": 0.4178541670553386,
+   "unknowns": 693,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 141.984375,
+   "extra": {
+    "q": 0.2,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.2_L0_time",
+   "seconds": 0.3434453750960529,
+   "unknowns": 1387,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 142.28125,
+   "extra": {
+    "q": 0.2,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.23_L0",
+   "seconds": 0.6532620419748127,
+   "unknowns": 1370,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 142.296875,
+   "extra": {
+    "q": 0.23,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.23_L0_half",
+   "seconds": 0.3957601669244468,
+   "unknowns": 685,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 142.296875,
+   "extra": {
+    "q": 0.23,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.23_L0_time",
+   "seconds": 0.332100042141974,
+   "unknowns": 1370,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 142.296875,
+   "extra": {
+    "q": 0.23,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26_L0",
+   "seconds": 0.649010790977627,
+   "unknowns": 1355,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 142.8125,
+   "extra": {
+    "q": 0.26,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26_L0_half",
+   "seconds": 0.401085042161867,
+   "unknowns": 677,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 142.953125,
+   "extra": {
+    "q": 0.26,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26_L0_time",
+   "seconds": 0.33266579103656113,
+   "unknowns": 1355,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 143.5,
+   "extra": {
+    "q": 0.26,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26827_L0",
+   "seconds": 0.6453771248925477,
+   "unknowns": 1351,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 143.609375,
+   "extra": {
+    "q": 0.2682695795279725,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26827_L0_half",
+   "seconds": 0.3957140001002699,
+   "unknowns": 675,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 143.796875,
+   "extra": {
+    "q": 0.2682695795279725,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26827_L0_time",
+   "seconds": 0.32970841717906296,
+   "unknowns": 1351,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 143.8125,
+   "extra": {
+    "q": 0.2682695795279725,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.3_L0",
+   "seconds": 0.6436601669993252,
+   "unknowns": 1337,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 143.84375,
+   "extra": {
+    "q": 0.3,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.3_L0_half",
+   "seconds": 0.39345424994826317,
+   "unknowns": 668,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 143.859375,
+   "extra": {
+    "q": 0.3,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.3_L0_time",
+   "seconds": 0.3238824578002095,
+   "unknowns": 1337,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 144.015625,
+   "extra": {
+    "q": 0.3,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.35_L0",
+   "seconds": 0.6338294171728194,
+   "unknowns": 1318,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.046875,
+   "extra": {
+    "q": 0.35,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.35_L0_half",
+   "seconds": 0.3908890839666128,
+   "unknowns": 659,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.046875,
+   "extra": {
+    "q": 0.35,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.35_L0_time",
+   "seconds": 0.32507758401334286,
+   "unknowns": 1318,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 144.265625,
+   "extra": {
+    "q": 0.35,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.390694_L0",
+   "seconds": 0.6285109170712531,
+   "unknowns": 1305,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.265625,
+   "extra": {
+    "q": 0.3906939937054613,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.390694_L0_half",
+   "seconds": 0.3910798339638859,
+   "unknowns": 652,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.359375,
+   "extra": {
+    "q": 0.3906939937054613,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.390694_L0_time",
+   "seconds": 0.31833429099060595,
+   "unknowns": 1305,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 144.546875,
+   "extra": {
+    "q": 0.3906939937054613,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.568987_L0",
+   "seconds": 0.6147817920427769,
+   "unknowns": 1258,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.640625,
+   "extra": {
+    "q": 0.5689866029018293,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.568987_L0_half",
+   "seconds": 0.381993249990046,
+   "unknowns": 629,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.703125,
+   "extra": {
+    "q": 0.5689866029018293,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.568987_L0_time",
+   "seconds": 0.3117797910235822,
+   "unknowns": 1258,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 144.71875,
+   "extra": {
+    "q": 0.5689866029018293,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.828643_L0",
+   "seconds": 0.5979054160416126,
+   "unknowns": 1211,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.90625,
+   "extra": {
+    "q": 0.8286427728546842,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.828643_L0_half",
+   "seconds": 0.36801391700282693,
+   "unknowns": 605,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 144.96875,
+   "extra": {
+    "q": 0.8286427728546842,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.828643_L0_time",
+   "seconds": 0.30143700004555285,
+   "unknowns": 1211,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.359375,
+   "extra": {
+    "q": 0.8286427728546842,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1_L0",
+   "seconds": 0.5831675408408046,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.53125,
+   "extra": {
+    "q": 1.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1_L0_half",
+   "seconds": 0.3633597921580076,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.53125,
+   "extra": {
+    "q": 1.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1_L0_time",
+   "seconds": 0.2954361659940332,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.53125,
+   "extra": {
+    "q": 1.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.20679_L0",
+   "seconds": 0.5835769169498235,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.53125,
+   "extra": {
+    "q": 1.2067926406393288,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.20679_L0_half",
+   "seconds": 0.3636619169265032,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.5625,
+   "extra": {
+    "q": 1.2067926406393288,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.20679_L0_time",
+   "seconds": 0.29418137506581843,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.5625,
+   "extra": {
+    "q": 1.2067926406393288,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.75751_L0",
+   "seconds": 0.5813634579535574,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.5625,
+   "extra": {
+    "q": 1.7575106248547894,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.75751_L0_half",
+   "seconds": 0.377085667103529,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.5625,
+   "extra": {
+    "q": 1.7575106248547894,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.75751_L0_time",
+   "seconds": 0.2963165419641882,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.5625,
+   "extra": {
+    "q": 1.7575106248547894,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2.55955_L0",
+   "seconds": 0.5816150410100818,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.578125,
+   "extra": {
+    "q": 2.559547922699533,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2.55955_L0_half",
+   "seconds": 0.3629445000551641,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.578125,
+   "extra": {
+    "q": 2.559547922699533,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2.55955_L0_time",
+   "seconds": 0.2943803339730948,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.59375,
+   "extra": {
+    "q": 2.559547922699533,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3.72759_L0",
+   "seconds": 0.5803327921312302,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.59375,
+   "extra": {
+    "q": 3.727593720314938,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3.72759_L0_half",
+   "seconds": 0.3616741250734776,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.59375,
+   "extra": {
+    "q": 3.727593720314938,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3.72759_L0_time",
+   "seconds": 0.29336479189805686,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.609375,
+   "extra": {
+    "q": 3.727593720314938,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q5.42868_L0",
+   "seconds": 0.5839281249791384,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.625,
+   "extra": {
+    "q": 5.428675439323859,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q5.42868_L0_half",
+   "seconds": 0.3619495830498636,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.625,
+   "extra": {
+    "q": 5.428675439323859,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q5.42868_L0_time",
+   "seconds": 0.29344954108819366,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 5.428675439323859,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6_L0",
+   "seconds": 0.5810169579926878,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 6.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6_L0_half",
+   "seconds": 0.36392462509684265,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 6.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6_L0_time",
+   "seconds": 0.29360679211094975,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 6.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q7.90604_L0",
+   "seconds": 0.7400582919362932,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 25,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 7.9060432109076855,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q7.90604_L0_half",
+   "seconds": 0.36130924988538027,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 7.9060432109076855,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q7.90604_L0_time",
+   "seconds": 0.29875383293256164,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 7.9060432109076855,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q8_L0",
+   "seconds": 0.8044861659873277,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 27,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 8.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q8_L0_half",
+   "seconds": 0.3609770000912249,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 8.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q8_L0_time",
+   "seconds": 0.2916787499561906,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.65625,
+   "extra": {
+    "q": 8.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10_L0",
+   "seconds": 0.5862050838768482,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 10.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10_L0_half",
+   "seconds": 0.3620665830094367,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 10.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10_L0_time",
+   "seconds": 0.33763008285313845,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 10.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q11.514_L0",
+   "seconds": 0.7204159160610288,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 11.513953993264458,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q11.514_L0_half",
+   "seconds": 0.36145683308131993,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 11.513953993264458,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q11.514_L0_time",
+   "seconds": 0.3167765000835061,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 11.513953993264458,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q12_L0",
+   "seconds": 0.5823160829022527,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 12.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q12_L0_half",
+   "seconds": 0.3408368749078363,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 12.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q12_L0_time",
+   "seconds": 0.4040075000375509,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 12.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q15_L0",
+   "seconds": 0.5364019582048059,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 15.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q15_L0_half",
+   "seconds": 0.33109479187987745,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 15.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q15_L0_time",
+   "seconds": 0.41454437491483986,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 27,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 15.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q16.7683_L0",
+   "seconds": 0.5338430828414857,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 16.768329368110066,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q16.7683_L0_half",
+   "seconds": 0.33949370798654854,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 16.768329368110066,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q16.7683_L0_time",
+   "seconds": 0.2905380839947611,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 16.768329368110066,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q18_L0",
+   "seconds": 0.5795198751147836,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.671875,
+   "extra": {
+    "q": 18.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q18_L0_half",
+   "seconds": 0.3358652500901371,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 18.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q18_L0_time",
+   "seconds": 0.26967737497761846,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 18.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q22_L0",
+   "seconds": 0.5769515000283718,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 22.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q22_L0_half",
+   "seconds": 0.3476344170048833,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 22.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q22_L0_time",
+   "seconds": 0.3496940420009196,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 1024,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 22.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q24.4205_L0",
+   "seconds": 0.5374748751055449,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 24.420530945486497,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q24.4205_L0_half",
+   "seconds": 0.33364279102534056,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 145.734375,
+   "extra": {
+    "q": 24.420530945486497,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q24.4205_L0_time",
+   "seconds": 0.2987781669944525,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.125,
+   "extra": {
+    "q": 24.420530945486497,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q35.5648_L0",
+   "seconds": 0.5403889999724925,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.125,
+   "extra": {
+    "q": 35.564803062231285,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q35.5648_L0_half",
+   "seconds": 0.3409687918610871,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.125,
+   "extra": {
+    "q": 35.564803062231285,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q35.5648_L0_time",
+   "seconds": 0.32512404187582433,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 21,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.140625,
+   "extra": {
+    "q": 35.564803062231285,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q51.7947_L0",
+   "seconds": 0.5817697918973863,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.171875,
+   "extra": {
+    "q": 51.79474679231202,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q51.7947_L0_half",
+   "seconds": 0.3377122499514371,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.171875,
+   "extra": {
+    "q": 51.79474679231202,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q51.7947_L0_time",
+   "seconds": 0.3170782499946654,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.171875,
+   "extra": {
+    "q": 51.79474679231202,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q75.4312_L0",
+   "seconds": 1.0176119999960065,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 35,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 75.43120063354607,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q75.4312_L0_half",
+   "seconds": 0.3412695829756558,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 75.43120063354607,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q75.4312_L0_time",
+   "seconds": 0.32592079089954495,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 21,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 75.43120063354607,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q100_L0",
+   "seconds": 0.8064931670669466,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 100.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q100_L0_half",
+   "seconds": 0.3414312500972301,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 100.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q100_L0_time",
+   "seconds": 0.27099137497134507,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 100.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q109.854_L0",
+   "seconds": 0.7575544170103967,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 24,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 109.85411419875572,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q109.854_L0_half",
+   "seconds": 0.33715045894496143,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.1875,
+   "extra": {
+    "q": 109.85411419875572,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q109.854_L0_time",
+   "seconds": 0.537691542180255,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 37,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.203125,
+   "extra": {
+    "q": 109.85411419875572,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q159.986_L0",
+   "seconds": 1.2224400420673192,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 43,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.203125,
+   "extra": {
+    "q": 159.98587196060572,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q159.986_L0_half",
+   "seconds": 0.3331136249471456,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 159.98587196060572,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q159.986_L0_time",
+   "seconds": 1.1350575420074165,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 88,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 159.98587196060572,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q232.995_L0",
+   "seconds": 0.8057601251639426,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 232.99518105153672,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q232.995_L0_half",
+   "seconds": 0.36266195797361434,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 232.99518105153672,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q232.995_L0_time",
+   "seconds": 0.31751570804044604,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 232.99518105153672,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q339.322_L0",
+   "seconds": 0.9882777079474181,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 32,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 339.3221771895323,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q339.322_L0_half",
+   "seconds": 0.33674429217353463,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 339.3221771895323,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q339.322_L0_time",
+   "seconds": 0.2945959169883281,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 339.3221771895323,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q494.171_L0",
+   "seconds": 2.076572374906391,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 81,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 494.1713361323828,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q494.171_L0_half",
+   "seconds": 0.3327931249514222,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 494.1713361323828,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q494.171_L0_time",
+   "seconds": 0.4039012498687953,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 494.1713361323828,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q719.686_L0",
+   "seconds": 0.581346457824111,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 719.6856730011514,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q719.686_L0_half",
+   "seconds": 0.3360721250064671,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 719.6856730011514,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q719.686_L0_time",
+   "seconds": 0.48350808396935463,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 32,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 719.6856730011514,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1048.11_L0",
+   "seconds": 0.6898775410372764,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.21875,
+   "extra": {
+    "q": 1048.1131341546852,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1048.11_L0_half",
+   "seconds": 0.36289854208007455,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 1048.1131341546852,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1048.11_L0_time",
+   "seconds": 2.0690587921999395,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 170,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 1048.1131341546852,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1526.42_L0",
+   "seconds": 0.7581227088812739,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 25,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 1526.4179671752302,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1526.42_L0_half",
+   "seconds": 0.3332879589870572,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 1526.4179671752302,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1526.42_L0_time",
+   "seconds": 0.38115687505342066,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 25,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 1526.4179671752302,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2223_L0",
+   "seconds": 0.6975646670907736,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 2222.996482526191,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2223_L0_half",
+   "seconds": 0.33408483397215605,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 2222.996482526191,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2223_L0_time",
+   "seconds": 0.2943984589073807,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 2222.996482526191,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3237.46_L0",
+   "seconds": 0.8320914159994572,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 27,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.234375,
+   "extra": {
+    "q": 3237.45754281764,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3237.46_L0_half",
+   "seconds": 0.330549499951303,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 3237.45754281764,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3237.46_L0_time",
+   "seconds": 0.7459961660206318,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 54,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 3237.45754281764,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q4714.87_L0",
+   "seconds": 0.6445296250749379,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 21,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 4714.8663634573895,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q4714.87_L0_half",
+   "seconds": 0.33285295916721225,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 4714.8663634573895,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q4714.87_L0_time",
+   "seconds": 0.3138949170242995,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 4714.8663634573895,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6866.49_L0",
+   "seconds": 1.2783195420634001,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 43,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 6866.488450042998,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6866.49_L0_half",
+   "seconds": 0.33796208282001317,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 6866.488450042998,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6866.49_L0_time",
+   "seconds": 0.34779783291742206,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 6866.488450042998,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10000_L0",
+   "seconds": 1.308051791973412,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 46,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 10000.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10000_L0_half",
+   "seconds": 0.43742125015705824,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 10000.0,
+    "lam": 0.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10000_L0_time",
+   "seconds": 1.1141909998841584,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 87,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.25,
+   "extra": {
+    "q": 10000.0,
+    "lam": 0.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0001_L1",
+   "seconds": 0.9909132500179112,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.28125,
+   "extra": {
+    "q": 0.0001,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0001_L1_half",
+   "seconds": 0.5031952918507159,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.28125,
+   "extra": {
+    "q": 0.0001,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0001_L1_time",
+   "seconds": 0.48305875016376376,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.28125,
+   "extra": {
+    "q": 0.0001,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000145635_L1",
+   "seconds": 0.9412594998721033,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.28125,
+   "extra": {
+    "q": 0.00014563484775012445,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000145635_L1_half",
+   "seconds": 0.505620582960546,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.28125,
+   "extra": {
+    "q": 0.00014563484775012445,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000145635_L1_time",
+   "seconds": 0.4798353749793023,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.296875,
+   "extra": {
+    "q": 0.00014563484775012445,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000212095_L1",
+   "seconds": 0.99336904194206,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.296875,
+   "extra": {
+    "q": 0.00021209508879201905,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000212095_L1_half",
+   "seconds": 0.5064088329672813,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.296875,
+   "extra": {
+    "q": 0.00021209508879201905,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000212095_L1_time",
+   "seconds": 0.49196675000712276,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.296875,
+   "extra": {
+    "q": 0.00021209508879201905,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000308884_L1",
+   "seconds": 0.9951307089067996,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.296875,
+   "extra": {
+    "q": 0.00030888435964774815,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000308884_L1_half",
+   "seconds": 0.5012475841213018,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.00030888435964774815,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000308884_L1_time",
+   "seconds": 0.4809883330017328,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.00030888435964774815,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000449843_L1",
+   "seconds": 0.9955394170247018,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.0004498432668969444,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000449843_L1_half",
+   "seconds": 0.5111985828261822,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.0004498432668969444,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000449843_L1_time",
+   "seconds": 0.4815237501170486,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.0004498432668969444,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000655129_L1",
+   "seconds": 0.9899882921017706,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.0006551285568595509,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000655129_L1_half",
+   "seconds": 0.505098459077999,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.0006551285568595509,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000655129_L1_time",
+   "seconds": 0.5029906670097262,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.328125,
+   "extra": {
+    "q": 0.0006551285568595509,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000954095_L1",
+   "seconds": 0.9955245829187334,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0009540954763499944,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000954095_L1_half",
+   "seconds": 0.5273825840558857,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0009540954763499944,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.000954095_L1_time",
+   "seconds": 0.4906975000631064,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0009540954763499944,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0013895_L1",
+   "seconds": 0.9331523750443012,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0013894954943731374,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0013895_L1_half",
+   "seconds": 0.5044890830758959,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0013894954943731374,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0013895_L1_time",
+   "seconds": 0.5004057500045747,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0013894954943731374,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00202359_L1",
+   "seconds": 0.9914957920555025,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0020235896477251557,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00202359_L1_half",
+   "seconds": 0.4994092080742121,
+   "unknowns": 961,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0020235896477251557,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00202359_L1_time",
+   "seconds": 0.47152787493541837,
+   "unknowns": 1924,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.34375,
+   "extra": {
+    "q": 0.0020235896477251557,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00294705_L1",
+   "seconds": 0.8551572500728071,
+   "unknowns": 1904,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.375,
+   "extra": {
+    "q": 0.0029470517025518097,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00294705_L1_half",
+   "seconds": 0.4969589579850435,
+   "unknowns": 951,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.375,
+   "extra": {
+    "q": 0.0029470517025518097,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00294705_L1_time",
+   "seconds": 0.4372203750535846,
+   "unknowns": 1904,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.375,
+   "extra": {
+    "q": 0.0029470517025518097,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00429193_L1",
+   "seconds": 0.8406565841287374,
+   "unknowns": 1858,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.375,
+   "extra": {
+    "q": 0.004291934260128779,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00429193_L1_half",
+   "seconds": 0.4923942079767585,
+   "unknowns": 929,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.375,
+   "extra": {
+    "q": 0.004291934260128779,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00429193_L1_time",
+   "seconds": 0.42739570792764425,
+   "unknowns": 1858,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.40625,
+   "extra": {
+    "q": 0.004291934260128779,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00625055_L1",
+   "seconds": 0.8198668749537319,
+   "unknowns": 1812,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.421875,
+   "extra": {
+    "q": 0.0062505519252739694,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00625055_L1_half",
+   "seconds": 0.5086300419643521,
+   "unknowns": 905,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.421875,
+   "extra": {
+    "q": 0.0062505519252739694,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00625055_L1_time",
+   "seconds": 0.41549233393743634,
+   "unknowns": 1812,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.4375,
+   "extra": {
+    "q": 0.0062505519252739694,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00910298_L1",
+   "seconds": 0.8188998750410974,
+   "unknowns": 1766,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.4375,
+   "extra": {
+    "q": 0.009102981779915217,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00910298_L1_half",
+   "seconds": 0.4667444168590009,
+   "unknowns": 883,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.4375,
+   "extra": {
+    "q": 0.009102981779915217,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.00910298_L1_time",
+   "seconds": 0.4200813330244273,
+   "unknowns": 1766,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.4375,
+   "extra": {
+    "q": 0.009102981779915217,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.01_L1",
+   "seconds": 0.8092175829224288,
+   "unknowns": 1754,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5,
+   "extra": {
+    "q": 0.01,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.01_L1_half",
+   "seconds": 0.46790899988263845,
+   "unknowns": 877,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5,
+   "extra": {
+    "q": 0.01,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.01_L1_time",
+   "seconds": 0.40402966691181064,
+   "unknowns": 1754,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.515625,
+   "extra": {
+    "q": 0.01,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0132571_L1",
+   "seconds": 0.7849366669543087,
+   "unknowns": 1720,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.515625,
+   "extra": {
+    "q": 0.013257113655901081,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0132571_L1_half",
+   "seconds": 0.46140999998897314,
+   "unknowns": 859,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.515625,
+   "extra": {
+    "q": 0.013257113655901081,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0132571_L1_time",
+   "seconds": 0.3985699589829892,
+   "unknowns": 1720,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.515625,
+   "extra": {
+    "q": 0.013257113655901081,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.019307_L1",
+   "seconds": 0.7855174581054598,
+   "unknowns": 1674,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.546875,
+   "extra": {
+    "q": 0.019306977288832496,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.019307_L1_half",
+   "seconds": 0.45575220906175673,
+   "unknowns": 837,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.546875,
+   "extra": {
+    "q": 0.019306977288832496,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.019307_L1_time",
+   "seconds": 0.3891111249104142,
+   "unknowns": 1674,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.546875,
+   "extra": {
+    "q": 0.019306977288832496,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0281177_L1",
+   "seconds": 0.7421970830764621,
+   "unknowns": 1628,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.02811768697974228,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0281177_L1_half",
+   "seconds": 0.44898633286356926,
+   "unknowns": 813,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.02811768697974228,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0281177_L1_time",
+   "seconds": 0.3835116249974817,
+   "unknowns": 1628,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.02811768697974228,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0409492_L1",
+   "seconds": 0.7306028339080513,
+   "unknowns": 1582,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.040949150623804234,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0409492_L1_half",
+   "seconds": 0.42948091705329716,
+   "unknowns": 791,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.040949150623804234,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0409492_L1_time",
+   "seconds": 0.37074141716584563,
+   "unknowns": 1582,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.040949150623804234,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0596362_L1",
+   "seconds": 0.7053003748878837,
+   "unknowns": 1536,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.5625,
+   "extra": {
+    "q": 0.05963623316594643,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0596362_L1_half",
+   "seconds": 0.4242741670459509,
+   "unknowns": 767,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.05963623316594643,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0596362_L1_time",
+   "seconds": 0.3592583751305938,
+   "unknowns": 1536,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.05963623316594643,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0868511_L1",
+   "seconds": 0.7031369169708341,
+   "unknowns": 1490,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.08685113737513521,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0868511_L1_half",
+   "seconds": 0.4226001249626279,
+   "unknowns": 745,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.08685113737513521,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.0868511_L1_time",
+   "seconds": 0.3526629579719156,
+   "unknowns": 1490,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.08685113737513521,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.12_L1",
+   "seconds": 0.6887197499163449,
+   "unknowns": 1450,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.12,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.12_L1_half",
+   "seconds": 0.4132402909453958,
+   "unknowns": 725,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.12,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.12_L1_time",
+   "seconds": 0.3428209580015391,
+   "unknowns": 1450,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.12,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.126486_L1",
+   "seconds": 0.6846106250304729,
+   "unknowns": 1443,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.12648552168552957,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.126486_L1_half",
+   "seconds": 0.410191458882764,
+   "unknowns": 721,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.578125,
+   "extra": {
+    "q": 0.12648552168552957,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.126486_L1_time",
+   "seconds": 0.3438365829642862,
+   "unknowns": 1443,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.12648552168552957,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.14_L1",
+   "seconds": 0.6668763749767095,
+   "unknowns": 1431,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.14,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.14_L1_half",
+   "seconds": 0.4115517500322312,
+   "unknowns": 715,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.14,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.14_L1_time",
+   "seconds": 0.34012512513436377,
+   "unknowns": 1431,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.14,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.16_L1",
+   "seconds": 0.6608450408093631,
+   "unknowns": 1414,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.16,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.16_L1_half",
+   "seconds": 0.40599341690540314,
+   "unknowns": 707,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.16,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.16_L1_time",
+   "seconds": 0.33603604114614427,
+   "unknowns": 1414,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.16,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.18_L1",
+   "seconds": 0.6536319169681519,
+   "unknowns": 1400,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.18,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.18_L1_half",
+   "seconds": 0.4073455829638988,
+   "unknowns": 699,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.18,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.18_L1_time",
+   "seconds": 0.3368342500180006,
+   "unknowns": 1400,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.59375,
+   "extra": {
+    "q": 0.18,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.184207_L1",
+   "seconds": 0.6559099578298628,
+   "unknowns": 1397,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.18420699693267145,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.184207_L1_half",
+   "seconds": 0.39784316695295274,
+   "unknowns": 698,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.18420699693267145,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.184207_L1_time",
+   "seconds": 0.3342855838127434,
+   "unknowns": 1397,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.18420699693267145,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.2_L1",
+   "seconds": 0.6486177500337362,
+   "unknowns": 1387,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.2,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.2_L1_half",
+   "seconds": 0.39780504209920764,
+   "unknowns": 693,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.2,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.2_L1_time",
+   "seconds": 0.33220225013792515,
+   "unknowns": 1387,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.2,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.23_L1",
+   "seconds": 0.6429550831671804,
+   "unknowns": 1370,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.23,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.23_L1_half",
+   "seconds": 0.3955750409513712,
+   "unknowns": 685,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.23,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.23_L1_time",
+   "seconds": 0.32731162500567734,
+   "unknowns": 1370,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.23,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26_L1",
+   "seconds": 0.6527013329323381,
+   "unknowns": 1355,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.26,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26_L1_half",
+   "seconds": 0.39463312504813075,
+   "unknowns": 677,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.26,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26_L1_time",
+   "seconds": 0.323245459003374,
+   "unknowns": 1355,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.26,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26827_L1",
+   "seconds": 0.6392973340116441,
+   "unknowns": 1351,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.2682695795279725,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26827_L1_half",
+   "seconds": 0.39394991705194116,
+   "unknowns": 675,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.609375,
+   "extra": {
+    "q": 0.2682695795279725,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.26827_L1_time",
+   "seconds": 0.32585370796732605,
+   "unknowns": 1351,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.2682695795279725,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.3_L1",
+   "seconds": 0.6514339160639793,
+   "unknowns": 1337,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.3,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.3_L1_half",
+   "seconds": 0.39068762492388487,
+   "unknowns": 668,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.3,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.3_L1_time",
+   "seconds": 0.3323131250217557,
+   "unknowns": 1337,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.3,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.35_L1",
+   "seconds": 0.6337634169030935,
+   "unknowns": 1318,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.35,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.35_L1_half",
+   "seconds": 0.38620887510478497,
+   "unknowns": 659,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.35,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.35_L1_time",
+   "seconds": 0.31872304202988744,
+   "unknowns": 1318,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.35,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.390694_L1",
+   "seconds": 0.6248534168116748,
+   "unknowns": 1305,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.3906939937054613,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.390694_L1_half",
+   "seconds": 0.38542708405293524,
+   "unknowns": 652,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.3906939937054613,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.390694_L1_time",
+   "seconds": 0.31549308309331536,
+   "unknowns": 1305,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.3906939937054613,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.568987_L1",
+   "seconds": 0.6062546249013394,
+   "unknowns": 1258,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.5689866029018293,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.568987_L1_half",
+   "seconds": 0.37457050010561943,
+   "unknowns": 629,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.5689866029018293,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.568987_L1_time",
+   "seconds": 0.30625029210932553,
+   "unknowns": 1258,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.5689866029018293,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.828643_L1",
+   "seconds": 0.5912187499925494,
+   "unknowns": 1211,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.8286427728546842,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.828643_L1_half",
+   "seconds": 0.3664559170138091,
+   "unknowns": 605,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.8286427728546842,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q0.828643_L1_time",
+   "seconds": 0.30151487491093576,
+   "unknowns": 1211,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 0.8286427728546842,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1_L1",
+   "seconds": 0.6101546250283718,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 1.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1_L1_half",
+   "seconds": 0.35906412499025464,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 1.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1_L1_time",
+   "seconds": 0.29294345807284117,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 1.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.20679_L1",
+   "seconds": 0.6066111249383539,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 1.2067926406393288,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.20679_L1_half",
+   "seconds": 0.3589543339330703,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 1.2067926406393288,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.20679_L1_time",
+   "seconds": 0.29672887502238154,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.625,
+   "extra": {
+    "q": 1.2067926406393288,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.75751_L1",
+   "seconds": 0.5792230418883264,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.640625,
+   "extra": {
+    "q": 1.7575106248547894,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.75751_L1_half",
+   "seconds": 0.35930170794017613,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.640625,
+   "extra": {
+    "q": 1.7575106248547894,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1.75751_L1_time",
+   "seconds": 0.3067097079474479,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.640625,
+   "extra": {
+    "q": 1.7575106248547894,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2.55955_L1",
+   "seconds": 0.6125072920694947,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.640625,
+   "extra": {
+    "q": 2.559547922699533,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2.55955_L1_half",
+   "seconds": 0.3634778340347111,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.640625,
+   "extra": {
+    "q": 2.559547922699533,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2.55955_L1_time",
+   "seconds": 0.29338183300569654,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 2.559547922699533,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3.72759_L1",
+   "seconds": 0.584580082911998,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 3.727593720314938,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3.72759_L1_half",
+   "seconds": 0.3561336249113083,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 3.727593720314938,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3.72759_L1_time",
+   "seconds": 0.2927259160205722,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 3.727593720314938,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q5.42868_L1",
+   "seconds": 0.5792162499856204,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 5.428675439323859,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q5.42868_L1_half",
+   "seconds": 0.37419529096223414,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 5.428675439323859,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q5.42868_L1_time",
+   "seconds": 0.2927561670076102,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 5.428675439323859,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6_L1",
+   "seconds": 0.604851083131507,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 6.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6_L1_half",
+   "seconds": 0.36046650004573166,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 6.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6_L1_time",
+   "seconds": 0.2941620829515159,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 6.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q7.90604_L1",
+   "seconds": 0.6040842500515282,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 7.9060432109076855,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q7.90604_L1_half",
+   "seconds": 0.35431479196995497,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 7.9060432109076855,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q7.90604_L1_time",
+   "seconds": 0.2912465841509402,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 7.9060432109076855,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q8_L1",
+   "seconds": 0.6716997080948204,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 8.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q8_L1_half",
+   "seconds": 0.35838245903141797,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 8.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q8_L1_time",
+   "seconds": 0.2925920831039548,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 8.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10_L1",
+   "seconds": 0.5893798749893904,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 10.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10_L1_half",
+   "seconds": 0.371460875030607,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 10.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10_L1_time",
+   "seconds": 0.33913204190321267,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 10.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q11.514_L1",
+   "seconds": 0.6541349589824677,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 11.513953993264458,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q11.514_L1_half",
+   "seconds": 0.3713117497973144,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 11.513953993264458,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q11.514_L1_time",
+   "seconds": 0.3036335420329124,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 11.513953993264458,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q12_L1",
+   "seconds": 0.5675745420157909,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 12.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q12_L1_half",
+   "seconds": 0.35363545804284513,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 12.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q12_L1_time",
+   "seconds": 0.3135802501346916,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.65625,
+   "extra": {
+    "q": 12.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q15_L1",
+   "seconds": 0.5550704998895526,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 15.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q15_L1_half",
+   "seconds": 0.34492850000970066,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 15.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q15_L1_time",
+   "seconds": 0.39131616591475904,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 15.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q16.7683_L1",
+   "seconds": 0.55963279097341,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 16.768329368110066,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q16.7683_L1_half",
+   "seconds": 0.34599629207514226,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 16.768329368110066,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q16.7683_L1_time",
+   "seconds": 0.3032701250631362,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 16.768329368110066,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q18_L1",
+   "seconds": 0.651488833129406,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 18.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q18_L1_half",
+   "seconds": 0.3459780840203166,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 18.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q18_L1_time",
+   "seconds": 0.28483649995177984,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 18.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q22_L1",
+   "seconds": 0.5806671250611544,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 22.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q22_L1_half",
+   "seconds": 0.3439033329486847,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 22.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q22_L1_time",
+   "seconds": 0.3159482500050217,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 22.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q24.4205_L1",
+   "seconds": 0.5566010000184178,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 24.420530945486497,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q24.4205_L1_half",
+   "seconds": 0.351551917148754,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 24.420530945486497,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q24.4205_L1_time",
+   "seconds": 0.2953068749047816,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 24.420530945486497,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q35.5648_L1",
+   "seconds": 0.5698420419357717,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 35.564803062231285,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q35.5648_L1_half",
+   "seconds": 0.3566847499459982,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 35.564803062231285,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q35.5648_L1_time",
+   "seconds": 0.28361616702750325,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 35.564803062231285,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q51.7947_L1",
+   "seconds": 0.6106717090588063,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 51.79474679231202,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q51.7947_L1_half",
+   "seconds": 0.35668112500570714,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 51.79474679231202,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q51.7947_L1_time",
+   "seconds": 0.3113873330876231,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 51.79474679231202,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q75.4312_L1",
+   "seconds": 0.5988698750734329,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 75.43120063354607,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q75.4312_L1_half",
+   "seconds": 0.34551179106347263,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 75.43120063354607,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q75.4312_L1_time",
+   "seconds": 0.341811542166397,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 75.43120063354607,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q100_L1",
+   "seconds": 0.6296822498552501,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 100.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q100_L1_half",
+   "seconds": 0.3471680411603302,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.671875,
+   "extra": {
+    "q": 100.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q100_L1_time",
+   "seconds": 0.2799798750784248,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 100.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q109.854_L1",
+   "seconds": 0.6800932909827679,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 109.85411419875572,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q109.854_L1_half",
+   "seconds": 0.3553237090818584,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 109.85411419875572,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q109.854_L1_time",
+   "seconds": 0.2797316249925643,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 109.85411419875572,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q159.986_L1",
+   "seconds": 0.6125258328393102,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 159.98587196060572,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q159.986_L1_half",
+   "seconds": 0.35567987500689924,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 159.98587196060572,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q159.986_L1_time",
+   "seconds": 1.1587546251248568,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 89,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 159.98587196060572,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q232.995_L1",
+   "seconds": 0.8122246249113232,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 232.99518105153672,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q232.995_L1_half",
+   "seconds": 0.36792745906859636,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 232.99518105153672,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q232.995_L1_time",
+   "seconds": 0.301364041864872,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 232.99518105153672,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q339.322_L1",
+   "seconds": 0.7779785830061883,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 339.3221771895323,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q339.322_L1_half",
+   "seconds": 0.34546129195950925,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 339.3221771895323,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q339.322_L1_time",
+   "seconds": 0.3075220421887934,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 339.3221771895323,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q494.171_L1",
+   "seconds": 0.6340826670639217,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 494.1713361323828,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q494.171_L1_half",
+   "seconds": 0.34816595795564353,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 494.1713361323828,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q494.171_L1_time",
+   "seconds": 0.3981391249690205,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 494.1713361323828,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q719.686_L1",
+   "seconds": 0.597810624865815,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 719.6856730011514,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q719.686_L1_half",
+   "seconds": 0.3566627078689635,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 719.6856730011514,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q719.686_L1_time",
+   "seconds": 0.308421541005373,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 719.6856730011514,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1048.11_L1",
+   "seconds": 0.6776142918970436,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 1048.1131341546852,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1048.11_L1_half",
+   "seconds": 0.3755484998691827,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 1048.1131341546852,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1048.11_L1_time",
+   "seconds": 0.33767562499269843,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 1048.1131341546852,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1526.42_L1",
+   "seconds": 0.8012038748711348,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 26,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 1526.4179671752302,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1526.42_L1_half",
+   "seconds": 0.3485924999695271,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 1526.4179671752302,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q1526.42_L1_time",
+   "seconds": 0.29371287510730326,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 1526.4179671752302,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2223_L1",
+   "seconds": 0.7193705828394741,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 2222.996482526191,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2223_L1_half",
+   "seconds": 0.3473435831256211,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 2222.996482526191,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q2223_L1_time",
+   "seconds": 0.3019415831658989,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.6875,
+   "extra": {
+    "q": 2222.996482526191,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3237.46_L1",
+   "seconds": 0.6331154580693692,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 21,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 3237.45754281764,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3237.46_L1_half",
+   "seconds": 0.3536472087725997,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 3237.45754281764,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q3237.46_L1_time",
+   "seconds": 0.7408722080290318,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 54,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 3237.45754281764,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q4714.87_L1",
+   "seconds": 0.6695144169498235,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 22,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 4714.8663634573895,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q4714.87_L1_half",
+   "seconds": 0.34296870813705027,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 4714.8663634573895,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q4714.87_L1_time",
+   "seconds": 0.3025958340149373,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 4714.8663634573895,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6866.49_L1",
+   "seconds": 0.7772806249558926,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 25,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 6866.488450042998,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6866.49_L1_half",
+   "seconds": 0.3349030001554638,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 18,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 6866.488450042998,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q6866.49_L1_time",
+   "seconds": 0.33058466599322855,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 21,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.703125,
+   "extra": {
+    "q": 6866.488450042998,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10000_L1",
+   "seconds": 1.0250793749000877,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 36,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.71875,
+   "extra": {
+    "q": 10000.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10000_L1_half",
+   "seconds": 0.36245699995197356,
+   "unknowns": 594,
+   "lu_fill": 0,
+   "gmres_iterations": 19,
+   "phase_steps": 2048,
+   "peak_rss_mb": 146.71875,
+   "extra": {
+    "q": 10000.0,
+    "lam": 1.0,
+    "level": "dipole_half",
+    "time": "production"
+   }
+  },
+  {
+   "campaign": "dipole_response",
+   "kind": "dipole_periodic",
+   "case": "periodic_q10000_L1_time",
+   "seconds": 0.31643662485294044,
+   "unknowns": 1188,
+   "lu_fill": 0,
+   "gmres_iterations": 20,
+   "phase_steps": 1024,
+   "peak_rss_mb": 146.71875,
+   "extra": {
+    "q": 10000.0,
+    "lam": 1.0,
+    "level": "dipole",
+    "time": "half"
+   }
+  }
+ ],
+ "seconds": 211.81155792973004
+}

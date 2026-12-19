@@ -1,0 +1,74 @@
+{
+ "campaign": "validation",
+ "created_utc": "2026-12-17T08:18:11+00:00",
+ "code_hash": "3523a51b86b1eecf935a70e9e0a95251cca273c68c60b586ad1b01961cc3557c",
+ "config_hash": "c0df320fc9775960e978849b6b36b587fa263874d92d3e6d9656174e5c7f4e2e",
+ "config": "configs/validation.toml",
+ "inputs": {
+  "inputs/Cloc_kerr.wl": "84aaaa46089158a63bc4cb5b29342883c2bfd1700abb7ef1ebddd5374eeba4b6"
+ },
+ "grid_rules_sha256": "4c7b1c14a4ed2f94bd55b6357413a2a7b5b1cd3bc9ca69364f8c1e1fa962626b",
+ "git": {
+  "commit": "c5c983f3345c0fa7f7021bc3654f3535a71de732",
+  "branch": "publication-suite",
+  "dirty": false
+ },
+ "versions": {
+  "python": "3.13.5",
+  "numpy": "2.3.1",
+  "scipy": "1.16.0",
+  "matplotlib": "3.10.3",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "records": [
+  {
+   "campaign": "validation",
+   "kind": "validation_study",
+   "case": "sink_convergence",
+   "seconds": 11.87260637502186,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 1596.265625,
+   "extra": {}
+  },
+  {
+   "campaign": "validation",
+   "kind": "validation_study",
+   "case": "grid_rules_check",
+   "seconds": 39.52971245814115,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 5336.890625,
+   "extra": {}
+  },
+  {
+   "campaign": "validation",
+   "kind": "validation_study",
+   "case": "periodic_convergence",
+   "seconds": 2734.2653971668333,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 5756.546875,
+   "extra": {}
+  },
+  {
+   "campaign": "validation",
+   "kind": "validation_study",
+   "case": "energy_checks",
+   "seconds": 512.1913027500268,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 5756.546875,
+   "extra": {}
+  }
+ ]
+}

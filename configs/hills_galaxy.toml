@@ -1,0 +1,25 @@
+# Fig. 4: energy-integrated nonplunging TDE rates in a Hernquist galaxy (Dehnen gamma = 1),
+# M_gal = 500 M_bh, 2 M_bh inside r_h, Schulze & Gebhardt (2011) M-sigma, ln Lambda = ln(M_bh/M_sun).
+# The energy grid, truncations and spatial/time grids come from configs/grid_rules.toml.
+gamma = 1.0
+mu_gal = 500.0
+
+[curves]
+# (spin, Lambda list, masses [M_sun]); masses densified near the cliffs and the island
+a099 = { spin = 0.99, lambdas = [0.0, 1.0, inf], masses = [1e7, 2e7, 3.5e7, 5e7, 6e7, 8e7, 1e8, 1.5e8, 2e8, 2.5e8, 3e8, 3.5e8, 4e8, 4.5e8, 4.8e8, 5e8, 5.2e8, 5.35e8, 5.4e8, 5.55e8, 5.7e8, 5.8e8, 5.85e8, 5.88e8] }
+a075 = { spin = 0.75, lambdas = [1.0], masses = [1e7, 3e7, 5.5e7, 8e7, 1e8, 1.25e8, 1.5e8, 1.65e8, 1.8e8, 1.9e8, 2e8, 2.05e8, 2.1e8] }
+a000 = { spin = 0.0, lambdas = [1.0], masses = [1e7, 2e7, 4e7, 5e7, 6e7, 6.8e7, 7.5e7, 8e7, 8.5e7, 8.7e7, 8.85e7, 8.95e7, 8.99e7] }
+
+[periodic]
+# pericentre-removal markers on the a = 0.99 curve: M = 10^(7 + k/12), k = 0..21 (4 s.f.), the
+# on-page marker spacing of Figs. 2 and 3 (every other point of their 50-point grid in 8 decades)
+masses = [1e7, 1.212e7, 1.468e7, 1.778e7, 2.154e7, 2.61e7, 3.162e7, 3.831e7, 4.642e7, 5.623e7, 6.813e7,
+          8.254e7, 1e8, 1.212e8, 1.468e8, 1.778e8, 2.154e8, 2.61e8, 3.162e8, 3.831e8, 4.642e8, 5.623e8]
+lambdas = [0.0, 1.0, inf]
+n_nodes = 25                 # energy nodes for the markers (sink curves use grid_rules [energy])
+
+[numbers]
+# Direct paired sink solves for the spin comparison, separate from Fig. 4's plotting grid.
+# Sample more densely around the largest difference near 7.3e7 solar masses.
+match_masses = [1e7, 2e7, 3e7, 3.5e7, 4e7, 5e7, 5.5e7, 6e7, 6.5e7, 7e7, 7.2e7,
+                7.3e7, 7.4e7, 7.5e7, 8e7, 8.5e7, 9e7, 1e8]

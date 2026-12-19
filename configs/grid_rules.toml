@@ -1,0 +1,64 @@
+# Grid, phase-step and energy rules shared by every campaign.
+#
+# Convergence evidence: results/validation/ (campaigns/validation.py).
+# Production is level 3 of the sink convergence study's base grid; the half-resolution pair is level 2.
+
+[production]
+c = 0.05               # ds_min = max(c * min(1, sqrt(q)), ds_floor) across the boundary band
+ds_floor = 0.0025      # floor on ds_min (the empty-cone regime, see [errors])
+growth = 1.0333        # 1.3 ** (1/8): ratio of neighbouring radial widths outside the band
+ds_max = 0.125         # largest radial width
+pad = 32               # extra fine cells on each side of the band
+n_x = 32               # level-0 angular cells ...
+x_refine = 8           # ... each split into 8: 256 angular cells, nested with the half grid
+quad = 16              # Gauss nodes per angular cell for the region moments
+rmin_factor = 1e-7     # reflecting inner cutoff R_min = R0 * rmin_factor
+cut_cell = "linear"    # second-order cut cells with the M-matrix limiter
+
+[half]
+# The production grid with every cell doubled (one refinement level coarser).
+coarsen_levels = 1
+
+[errors]
+# Richardson estimate from the production/half pair:
+#   error = safety * |X_prod - X_half| / (2^p - 1).
+# p = 2 where ds_min <= empty_cone_ratio * sqrt(q) (measured orders 1.7-2.2).
+# Deeper, the cone is empty on the grid scale and convergence is first order: p = 1.
+order = 2.0
+empty_cone_order = 1.0
+empty_cone_ratio = 1.0
+safety = 2.0
+# Empty-cone convergence is irregular (measured orders 0.8-1.5), so its estimates get a
+# larger safety factor.
+empty_cone_safety = 4.0
+# Accuracy targets; values that miss them are reported with their error estimates.
+target_relative = 1e-3      # totals and ratios
+target_profile = 2e-3       # unit-mean angular profiles (absolute)
+
+[time]
+# Periodic solver phase steps: uniform Backward Euler (levels = 0). Graded steps give no
+# gain at equal step count; the error is set by the smooth part of the orbit.
+n = 256
+levels = 0
+repeats = 1
+order = 1.0            # Backward Euler: time error estimated from N and N/2 at fixed space
+n_1d = 2048            # 1D solves (Lambda -> infinity and the dipole tangent) are cheap; their
+                       # sensitive quantities (e.g. F-/F+ ~ 40, A at q ~ 1) need N > 256
+
+[dipole]
+# The P1 tangent is a 1D radial problem; it uses the production grid refined this many
+# times (its response is a boundary derivative, which needs ds << sqrt(q) at small q).
+refine = 2
+
+[energy]
+# Energy integral of the galaxy campaigns. Nodes uniform in ln r_a;
+# Simpson's rule; the error estimate is |S(n) - S((n+1)/2)| on the nested half grid.
+# Measured (Hernquist, a = 0.99, 1e7-5.9e8 M_sun, Lambda = 0 and inf): error vs 97 nodes
+# ~5e-3 at 13 nodes, <= 1e-4 at 25, <= 1e-7 at 49; convergence is faster than h^4.
+n_nodes = 49
+weight_cutoff = 1e-4        # drop energies where the isotropic dGamma/d ln r_a < 1e-4 of its peak
+rlc_max = 0.05              # keep R_lc^max = shape_max R0 <= 0.05 (small-R operator valid)
+
+[galaxy]
+df_table = 9600             # log-spaced Eddington table points (spline error < 1e-7)
+quadrature = 96             # Gauss nodes per segment in the DF, orbit and h(e) integrals

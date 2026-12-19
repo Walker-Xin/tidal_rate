@@ -1,0 +1,28 @@
+# Kerr boundaries campaign: Fig. 1 curves, Hills thresholds and quoted boundary numbers.
+# Black-hole masses are in solar masses; the star is in solar units.
+
+[star]
+mass = 1.0
+radius = 1.0
+eta = 1.0
+
+[figure1]
+spin = 0.99
+masses = [1.0e7, 8.0e7]     # dashed (base) and dotted (crossing) disruption curves
+n_x = 401                   # uniform x nodes on [-1, 1]; kinks are added exactly
+
+[hills]
+spins = [0.0, 0.75, 0.99]
+
+[numbers]
+spin = 0.99
+legendre_mass = 1.0e7       # c_l of L_tde^2 / <L_tde^2>
+legendre_lmax = 4
+quadrature_nodes = 32       # Gauss nodes per smooth piece; the error estimate uses 2x
+crossing_mass = 8.0e7       # x_cross quoted in the Fig. 1 caption
+
+[errors]
+# Relative perturbation of the stretching eigenvalue used to propagate floating-point
+# noise into root-solved numbers. Measured noise is ~1e-15; CSE vs direct evaluation
+# agree to 1e-13 (tests/test_kerr.py), so 1e-13 is a conservative bound.
+stretching_rel_noise = 1.0e-13

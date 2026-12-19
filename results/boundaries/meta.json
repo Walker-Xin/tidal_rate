@@ -1,0 +1,39 @@
+{
+ "campaign": "boundaries",
+ "created_utc": "2026-12-17T06:09:13+00:00",
+ "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+ "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473",
+ "config": "configs/boundaries.toml",
+ "inputs": {
+  "inputs/Cloc_kerr.wl": "84aaaa46089158a63bc4cb5b29342883c2bfd1700abb7ef1ebddd5374eeba4b6"
+ },
+ "grid_rules_sha256": "4c7b1c14a4ed2f94bd55b6357413a2a7b5b1cd3bc9ca69364f8c1e1fa962626b",
+ "git": {
+  "commit": "c5c983f3345c0fa7f7021bc3654f3535a71de732",
+  "branch": "publication-suite",
+  "dirty": false
+ },
+ "versions": {
+  "python": "3.13.5",
+  "numpy": "2.3.1",
+  "scipy": "1.16.0",
+  "matplotlib": "3.10.3",
+  "machine": "arm64",
+  "system": "Darwin"
+ },
+ "inputs_tensor_sha256": "84aaaa46089158a63bc4cb5b29342883c2bfd1700abb7ef1ebddd5374eeba4b6",
+ "records": [
+  {
+   "campaign": "boundaries",
+   "kind": "boundaries",
+   "case": "all",
+   "seconds": 1.7028979579918087,
+   "unknowns": 0,
+   "lu_fill": 0,
+   "gmres_iterations": 0,
+   "phase_steps": 0,
+   "peak_rss_mb": 462.734375,
+   "extra": {}
+  }
+ ]
+}

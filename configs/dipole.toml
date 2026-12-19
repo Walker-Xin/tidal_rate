@@ -1,0 +1,18 @@
+# Fig. 3: weak dipole R_lc = R0 (1 + eps x) at R0 = 1e-6.
+r0 = 1e-6
+lambdas = [0.0, 1.0]
+
+[analytic]
+# dense curve of the analytic sink response
+log10_q_min = -4.0
+log10_q_max = 4.0
+n_q = 481
+
+[periodic]
+# pericentre markers and residuals on the letter's 50-point display grid
+log10_q_min = -4.0
+log10_q_max = 4.0
+n_q = 50
+# extra points that resolve the residual peaks of panel (b)
+extra_q = [0.01, 0.12, 0.14, 0.16, 0.18, 0.2, 0.23, 0.26, 0.3, 0.35, 1.0,
+           6.0, 8.0, 10.0, 12.0, 15.0, 18.0, 22.0, 100.0]

@@ -1,0 +1,7 @@
+# Validation campaign: convergence studies and rule checks behind the error estimates
+# (results/validation/report.md).
+[energy]
+spin = 0.99
+masses = [1e7, 8e7, 3e8, 5.6e8, 5.88e8]
+nodes = [25, 49, 97]
+lambdas = [0.0, inf]

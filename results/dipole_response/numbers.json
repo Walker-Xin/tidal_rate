@@ -1,0 +1,39 @@
+{
+ "A_limit_L1": {
+  "value": 0.500001000001,
+  "error": 0.0,
+  "definition": "empty-cone limit of A for Lambda = 1: (1 + R0)/(2(1 - R0))"
+ },
+ "A_limit_L0": {
+  "value": 0.07238241365054197,
+  "error": 0.0,
+  "definition": "empty-cone limit of A for Lambda = 0: 1/ln(1/R0)"
+ },
+ "A_small_q_L1": {
+  "value": 0.5000260018262094,
+  "error": 0.0,
+  "definition": "analytic A at q = 1e-8, Lambda = 1"
+ },
+ "A_small_q_L0": {
+  "value": 0.07238550899530616,
+  "error": 0.0,
+  "definition": "analytic A at q = 1e-8, Lambda = 0"
+ },
+ "A_full_cone": {
+  "value": 0.9999999983333375,
+  "error": 0.0,
+  "definition": "analytic A at q = 1e8 (full-cone limit 1)"
+ },
+ "max_abs_delta_A_L1": {
+  "value": 0.07578431576041678,
+  "error": 0.00023001160109923204,
+  "at_q": 0.23,
+  "definition": "max over the periodic q values of |delta_A| at Lambda = 1"
+ },
+ "max_abs_delta_0_L1": {
+  "value": 0.07425577846124887,
+  "error": 0.00010267968196079363,
+  "at_q": 12.0,
+  "definition": "max over the periodic q values of |delta_0| at Lambda = 1"
+ }
+}

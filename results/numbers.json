@@ -1,0 +1,300 @@
+{
+ "boundaries.R_cap_ratio": {
+  "value": 4.802766277630724,
+  "error": 4.265713362655109e-15,
+  "error_basis": "rounding (closed form)",
+  "definition": "R_cap^max/R_cap^min = (L_cap(-1)/L_cap(+1))^2 at a = 0.99",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.c1": {
+  "value": -0.07970188145948157,
+  "error": 1.3877787807814457e-16,
+  "error_basis": "|Q(n) - Q(2n)|, n = 32 Gauss nodes",
+  "definition": "Legendre c_1 of L_tde^2/<L_tde^2>_x at a = 0.99, M = 1e+07 M_sun",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.c2": {
+  "value": 0.004111007861265946,
+  "error": 1.0460382560140147e-14,
+  "error_basis": "|Q(n) - Q(2n)|, n = 32 Gauss nodes",
+  "definition": "Legendre c_2 of L_tde^2/<L_tde^2>_x at a = 0.99, M = 1e+07 M_sun",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.x_cross_M8e7": {
+  "value": -0.43594583941988685,
+  "error": 5.487111310274714e-14,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "x where L_tde meets L_cap at a = 0.99, M = 8e+07 M_sun",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_hills_a0": {
+  "value": 90390476.94842668,
+  "error": 4.519523847421334e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "Hills mass max_x M_cross(x) at a = 0.0 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_hills_a075": {
+  "value": 214258908.32219657,
+  "error": 1.071294541610983e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "Hills mass max_x M_cross(x) at a = 0.75 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_onset_a075": {
+  "value": 57694548.303841814,
+  "error": 2.8847274151920907e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "crossing onset (x = -1) at a = 0.75 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_polar_a075": {
+  "value": 107222483.88284287,
+  "error": 5.361124194142144e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "x_cross = 0 at a = 0.75 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_prograde_a075": {
+  "value": 214258908.32219657,
+  "error": 1.071294541610983e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "prograde crossing (x = +1); equals M_hills (no island) at a = 0.75 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_hills_a099": {
+  "value": 588485169.6632029,
+  "error": 2.9424258483160143e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "Hills mass max_x M_cross(x) at a = 0.99 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_onset_a099": {
+  "value": 51617555.16469629,
+  "error": 2.5808777582348146e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "crossing onset (x = -1) at a = 0.99 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_polar_a099": {
+  "value": 127599473.93737283,
+  "error": 6.379973696868642e-06,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "x_cross = 0 at a = 0.99 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.M_prograde_a099": {
+  "value": 543293625.535255,
+  "error": 2.716468127676275e-05,
+  "error_basis": "S perturbed by 1e-13 (relative)",
+  "definition": "prograde crossing (x = +1); double-crossing island up to M_hills at a = 0.99 [M_sun]",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "boundaries.x_hills_a099": {
+  "value": 0.8751636489033054,
+  "error": 8.878041712303483e-08,
+  "error_basis": "S perturbed by 1e-13 (second order at the maximum) + xatol",
+  "definition": "inclination of the off-equatorial Hills mass at a = 0.99",
+  "source": "results/boundaries/numbers.json",
+  "code_hash": "bd0b5aa2d9aa7899a955e1cb3cdf87f41275f270e72a30f59fc0be7851fdd0ee",
+  "config_hash": "1c3e55f0a332cd873ffb5746936d9110790418da82fa5f48e7d67f3dd0b01473"
+ },
+ "kerr_capture.full_cone_ratio": {
+  "value": 1.9304267209419128,
+  "error": 0.0,
+  "definition": "int_{-1}^0 L_cap^2 dx / int_0^1 L_cap^2 dx",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.ratio_q1_sink_L1": {
+  "value": 1.7775278941326826,
+  "error": 8.370830032200516e-05,
+  "definition": "F-/F+ at q = 1, sink, Lambda = 1",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.sink_vs_periodic_ratio_q1_L1": {
+  "value": -0.011604394038607468,
+  "error": 0.0005801270200787768,
+  "definition": "(F-/F+)_sink / (F-/F+)_periodic - 1 at q = 1, Lambda = 1",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.ratio_q1_sink_L0": {
+  "value": 1.1237180040937589,
+  "error": 0.0,
+  "definition": "F-/F+ at q = 1, sink, Lambda = 0",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.sink_vs_periodic_ratio_q1_L0": {
+  "value": 0.014990310031880671,
+  "error": 0.0002622920933758962,
+  "definition": "(F-/F+)_sink / (F-/F+)_periodic - 1 at q = 1, Lambda = 0",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.ratio_q1_sink_Linf": {
+  "value": 2.430396607642785,
+  "error": 0.0,
+  "definition": "F-/F+ at q = 1, sink, Lambda = inf",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.sink_vs_periodic_ratio_q1_Linf": {
+  "value": 0.049949448692567344,
+  "error": 0.00022532621318807023,
+  "definition": "(F-/F+)_sink / (F-/F+)_periodic - 1 at q = 1, Lambda = inf",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "kerr_capture.max_abs_delta_F": {
+  "value": 0.038614290932773354,
+  "error": 7.162080139105585e-06,
+  "at": {
+   "q": 0.0001,
+   "lambda": "inf"
+  },
+  "definition": "max over the sweep of |F(Lambda)/F(Lambda=1) - 1|",
+  "source": "results/kerr_capture/numbers.json",
+  "code_hash": "59f1221f96f47fe612f1b265b351826696d8793beb2d0575702f066691276d30",
+  "config_hash": "6de760fb3509686d6493aa0ca34123be7f1d57e2bab6e62be78a6e9f4b58325c"
+ },
+ "dipole_response.A_limit_L1": {
+  "value": 0.500001000001,
+  "error": 0.0,
+  "definition": "empty-cone limit of A for Lambda = 1: (1 + R0)/(2(1 - R0))",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "dipole_response.A_limit_L0": {
+  "value": 0.07238241365054197,
+  "error": 0.0,
+  "definition": "empty-cone limit of A for Lambda = 0: 1/ln(1/R0)",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "dipole_response.A_small_q_L1": {
+  "value": 0.5000260018262094,
+  "error": 0.0,
+  "definition": "analytic A at q = 1e-8, Lambda = 1",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "dipole_response.A_small_q_L0": {
+  "value": 0.07238550899530616,
+  "error": 0.0,
+  "definition": "analytic A at q = 1e-8, Lambda = 0",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "dipole_response.A_full_cone": {
+  "value": 0.9999999983333375,
+  "error": 0.0,
+  "definition": "analytic A at q = 1e8 (full-cone limit 1)",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "dipole_response.max_abs_delta_A_L1": {
+  "value": 0.07578431576041678,
+  "error": 0.00023001160109923204,
+  "at_q": 0.23,
+  "definition": "max over the periodic q values of |delta_A| at Lambda = 1",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "dipole_response.max_abs_delta_0_L1": {
+  "value": 0.07425577846124887,
+  "error": 0.00010267968196079363,
+  "at_q": 12.0,
+  "definition": "max over the periodic q values of |delta_0| at Lambda = 1",
+  "source": "results/dipole_response/numbers.json",
+  "code_hash": "bed00dc0fd1f7ba634870c2a061bf6b450c2e431ecf0d90f01dad25c5a8a2905",
+  "config_hash": "11a21f4eb062bbb0b5618ea0517955686b0c14fbb16ce8e18e791214b27de830"
+ },
+ "hills_galaxy.M_hills_a099": {
+  "value": 588485169.6632029,
+  "source": "results/hills_galaxy/numbers.json",
+  "code_hash": "25bd2e19a6c2359cf66b96df1386ab97adc71296a6fdcfaab69221189761e153",
+  "config_hash": "7ba67ed2c508c586937cf217a678c0a5879abed0179c29da1df69ff7d69586b6",
+  "error": 2.9424258483160143e-05,
+  "error_basis": "as boundaries.M_hills_a099"
+ },
+ "hills_galaxy.M_polar_a099": {
+  "value": 127599473.93737283,
+  "source": "results/hills_galaxy/numbers.json",
+  "code_hash": "25bd2e19a6c2359cf66b96df1386ab97adc71296a6fdcfaab69221189761e153",
+  "config_hash": "7ba67ed2c508c586937cf217a678c0a5879abed0179c29da1df69ff7d69586b6",
+  "error": 6.379973696868642e-06,
+  "error_basis": "as boundaries.M_polar_a099"
+ },
+ "hills_galaxy.match_a099_Linf_vs_a075_L1": {
+  "value": 0.10155283261794512,
+  "masses": [
+   10000000.0,
+   20000000.0,
+   30000000.0,
+   35000000.0,
+   40000000.0,
+   50000000.0,
+   55000000.0,
+   60000000.0,
+   65000000.0,
+   70000000.0,
+   72000000.0,
+   73000000.0,
+   74000000.0,
+   75000000.0,
+   80000000.0,
+   85000000.0,
+   90000000.0,
+   100000000.0
+  ],
+  "at_mass": 73000000.0,
+  "error": 0.00021448319956061943,
+  "error_basis": "ratio times summed relative rate errors at the sampled peak",
+  "definition": "max |Gamma_np(0.99, inf)/Gamma_np(0.75, 1) - 1| on the paired sink mass grid",
+  "source": "results/hills_galaxy/numbers.json",
+  "code_hash": "25bd2e19a6c2359cf66b96df1386ab97adc71296a6fdcfaab69221189761e153",
+  "config_hash": "7ba67ed2c508c586937cf217a678c0a5879abed0179c29da1df69ff7d69586b6"
+ }
+}

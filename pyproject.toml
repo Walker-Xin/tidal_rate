@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidal_rate"
+version = "1.0.0"
+description = "Kerr tidal-disruption rate numerics"
+license = "GPL-3.0-only"
+requires-python = "==3.13.*"
+# Pinned dependencies live in requirements.txt.
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "slow: long-running test; excluded by `make fast-test`",
+]
